@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/userstatus.dev.ico",
     "slug": "userstatus-dev",
     "status": "up",
-    "uptime": "99.28%",
+    "uptime": "99.29%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.28%",
-    "time": 286,
-    "timeDay": 307,
-    "timeWeek": 273,
-    "timeMonth": 261,
-    "timeYear": 286,
+    "uptimeYear": "99.29%",
+    "time": 288,
+    "timeDay": 372,
+    "timeWeek": 280,
+    "timeMonth": 265,
+    "timeYear": 288,
     "dailyMinutesDown": {
       "2026-11-21": 408
     }
